@@ -16,70 +16,70 @@ const products = [
   {
     id: 1,
     name: "Nastar Toping Keju",
-    price: 70.000,
+    price: 70000,
     description: "",
     image: "k.jpeg"
   },
   {
     id: 2,
     name: "Coklat Karakter Ketupat",
-    price: 50.000,
+    price: 50000,
     description: "",
     image: "n.jpeg"
   },
   {
     id: 3,
     name: "Sagu Keju",
-    price: 55.000,
+    price: 55000,
     description: "",
     image: "a.jpeg"
   },
   {
     id: 4,
     name: "kastengel",
-    price: 80.000,
+    price: 80000,
     description: "",
     image: "b.jpeg"
   },
   {
     id: 5,
     name: "Semprit Susu",
-    price: 55.000,
+    price: 55000,
     description: "",
     image: "c.jpeg"
   },
   {
     id: 6,
     name: "Coklat Charakter Hello kitty",
-    price: 60.000,
+    price: 60000,
     description: "",
     image: "d.jpeg"
   },
   {
     id: 7,
     name: "Putri Salju",
-    price: 70.000,
+    price: 70000,
     description: "",
     image: "e.jpeg"
   },
   {
     id: 8,
     name: "Thumbprint Strawberry",
-    price: 75.000,
+    price: 75000,
     description: "",
     image: "f.jpeg"
   },
   {
     id: 9,
     name: "thumbprint coklat",
-    price: 75.000,
+    price: 75000,
     description: "",
     image: "g.jpeg"
   },
   {
     id: 10,
     name: "choco stik cookies",
-    price: 70.000,
+    price: 70000,
     description: "",
     image: "h.jpeg"
   },
