@@ -15,72 +15,72 @@ const WHATSAPP_NUMBER = "6285186853308";
 const products = [
   {
     id: 1,
-    name: "Nastar",
-    price: 65000,
-    description: "Nastar dengan selai nanas .",
+    name: "Nastar Toping Keju",
+    price: 70.000,
+    description: "",
     image: "k.jpeg"
   },
   {
     id: 2,
-    name: "Premium Nastar",
-    price: 85000,
-    description: "Nastar premium dengan bahan pilihan.",
+    name: "Coklat Karakter Ketupat",
+    price: 50.000,
+    description: "",
     image: "n.jpeg"
   },
   {
     id: 3,
-    name: "Cheese Nastar",
-    price: 75000,
-    description: "Perpaduan nastar dan keju yang gurih.",
+    name: "Sagu Keju",
+    price: 55.000,
+    description: "",
     image: "a.jpeg"
   },
   {
     id: 4,
-    name: "Nastar Melted",
-    price: 80000,
-    description: "Nastar lembut dengan sensasi lumer.",
+    name: "kastengel",
+    price: 80.000,
+    description: "",
     image: "b.jpeg"
   },
   {
     id: 5,
-    name: "Nastar Cookies",
-    price: 70000,
-    description: "Cookies nanas dengan rasa buttery.",
+    name: "Semprit Susu",
+    price: 55.000,
+    description: "",
     image: "c.jpeg"
   },
   {
     id: 6,
-    name: "Coklat Charakter",
-    price: 55000,
+    name: "Coklat Charakter Hello kitty",
+    price: 60.000,
     description: "",
     image: "d.jpeg"
   },
   {
     id: 7,
     name: "Putri Salju",
-    price: 95000,
-    description: ".",
+    price: 70.000,
+    description: "",
     image: "e.jpeg"
   },
   {
     id: 8,
-    name: "Nastar Choco",
-    price: 75000,
-    description: "Cookies dengan sentuhan rasa cokelat.",
+    name: "Thumbprint Strawberry",
+    price: 75.000,
+    description: "",
     image: "f.jpeg"
   },
   {
     id: 9,
-    name: "Special Box",
-    price: 120000,
-    description: "Paket spesial untuk keluarga dan hampers.",
+    name: "thumbprint coklat",
+    price: 75.000,
+    description: "",
     image: "g.jpeg"
   },
   {
     id: 10,
-    name: "Nastar Signature",
-    price: 100000,
-    description: "Signature recipe eksklusif D'YUKA.",
+    name: "choco stik cookies",
+    price: 70.000,
+    description: "",
     image: "h.jpeg"
   },
 ]
