@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D'Yuka | Premium Nastar</title>
+  <meta name="description" content="D'YUKA homemade premium nastar. Sweet moments, made with love.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="#home" class="logo">D'Yuka<span>.</span></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Buka menu">
+      ☰
+    </button>
+
+    <div class="nav-menu" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#produk">Produk</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#kontak">Kontak</a>
+      <a href="#keranjang">Keranjang <span id="cartCount">0</span></a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="home">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="small-title">HOMEMADE PREMIUM COOKIES</p>
+
+      <h1>Sweet Moments,<br>Made With Love.</h1>
+
+      <p class="hero-description">
+        Nikmati kelezatan nastar premium dengan rasa istimewa,
+        dibuat untuk menemani setiap momen berharga.
+      </p>
+
+      <a href="#produk" class="btn">Jelajahi Produk</a>
+    </div>
+  </header>
+
+  <!-- PRODUK -->
+  <section class="produk-section" id="produk">
+    <div class="section-heading">
+      <p class="small-title">OUR COLLECTION</p>
+      <h2>Produk <span>Unggulan</span></h2>
+      <p>Pilih nastar favoritmu dan nikmati setiap gigitannya.</p>
+    </div>
+
+    <div class="search-wrapper">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Cari produk nastar..."
+      >
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <!-- KERANJANG -->
+  <section class="cart-section" id="keranjang">
+    <div class="section-heading">
+      <p class="small-title">YOUR ORDER</p>
+      <h2>Keranjang <span>Belanja</span></h2>
+      <p>Periksa pesananmu sebelum melanjutkan ke WhatsApp.</p>
+    </div>
+
+    <div class="cart-container">
+      <div id="cartItems" class="cart-items"></div>
+
+      <div class="cart-summary">
+        <div class="total-row">
+          <span>Total Pesanan</span>
+          <strong id="cartTotal">Rp 0</strong>
+        </div>
+
+        <button class="btn checkout-btn" id="checkoutBtn">
+          Checkout via WhatsApp
+        </button>
+
+        <button class="clear-btn" id="clearCart">
+          Kosongkan Keranjang
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TENTANG -->
+  <section class="about-section" id="tentang">
+    <div class="about-content">
+      <p class="small-title">ABOUT D'YUKA</p>
+
+      <h2>Dibuat Dengan Cinta,<br>Disajikan Dengan Rasa.</h2>
+
+      <p>
+        D'YUKA hadir untuk memberikan pengalaman menikmati nastar
+        yang istimewa. Dibuat dengan perhatian pada rasa, kualitas,
+        dan setiap detail, agar setiap momen terasa lebih manis.
+      </p>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section class="contact-section" id="kontak">
+    <p class="small-title">GET IN TOUCH</p>
+
+    <h2>Let's Make Your Day <span>Sweet.</span></h2>
+
+    <p>Ingin memesan atau bertanya? Kami siap membantu.</p>
+
+    <a
+      href="https://wa.me/6285186853308"
+      class="btn"
+      target="_blank"
+      rel="noopener"
+    >
+      Hubungi Kami
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <a href="#home" class="footer-logo">D'YUKA<span>.</span></a>
+
+    <p>Sweet moments, made with love.</p>
+
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#produk">Produk</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+
+    <p class="copyright">
+      © 2026 D'YUKA. All rights reserved.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
